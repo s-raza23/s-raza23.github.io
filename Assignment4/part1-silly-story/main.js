@@ -9,24 +9,30 @@ function randomValueFromArray(array) {
   return array[random];
 }
 
-// Raw text strings
+// Solution: Raw text strings
 
-// Willy the Goblin
-// Big Daddy
-// Father Christmas
+const insertX = [
+  "Willy the Goblin",
+  "Big Daddy",
+  "Father Christmas"
+];
 
-// the soup kitchen
-// Disneyland
-// the White House
+const insertY = [
+  "the soup kitchen",
+  "Disneyland",
+  "the White House"
+];
 
-// spontaneously combusted
-// melted into a puddle on the sidewalk
-// turned into a slug and slithered away
+const insertZ = [
+  "spontaneously combusted",
+  "melted into a puddle on the sidewalk",
+  "turned into a slug and slithered away"
+];
 
 // Partial return random string function
 
 function returnRandomStoryString() {
-  // It was 94 Fahrenheit outside, so :insertx: went for a walk. When they got to :inserty:, they stared in horror for a few moments, then :insertz:. Bob saw the whole thing, but was not surprised — :insertx: weighs 300 pounds, and it was a hot day.
+  const storyText = "It was 94 Fahrenheit outside, so :insertx: went for a walk. When they got to :inserty:, they stared in horror for a few moments, then :insertz:. Bob saw the whole thing, but was not surprised — :insertx: weighs 300 pounds, and it was a hot day.";
 
   return storyText;
 }
