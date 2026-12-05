@@ -38,7 +38,7 @@ const storyText = 'It was 94 Fahrenheit outside, so :insertx: went for a walk. W
 generateBtn.addEventListener("click", generateStory);
 
 function generateStory() {
-  result
+  result();
 }
 
 // Result function
