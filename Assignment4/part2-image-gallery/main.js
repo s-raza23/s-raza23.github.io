@@ -35,3 +35,10 @@ for (const image of images) {
   // Update the display when a thumbnail is clicked
   newImage.addEventListener("click", updateDisplayedImage);
 }
+
+// Solution: Create the updateDisplayedImage() function
+
+function updateDisplayedImage(e) {
+  displayedImage.src = e.target.src;
+  displayedImage.alt = e.target.alt;
+}
