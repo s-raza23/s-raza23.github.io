@@ -144,6 +144,9 @@ collisionDetect() {
  }
 }
 
+const count = document.querySelector("p");
+let ballCount = 0;
+
 const balls = [];
 
 while (balls.length < 25) {
@@ -160,6 +163,8 @@ while (balls.length < 25) {
   );
 
   balls.push(ball);
+  ballCount++;
+  count.textContent = `Ball count: ${ballCount}`;
 }
 
 const evilCircle = new EvilCircle(
