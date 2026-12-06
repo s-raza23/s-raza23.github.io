@@ -103,7 +103,6 @@ class EvilCircle extends Shape {
     });
   }
 
-
 draw() {
   ctx.beginPath();
   ctx.lineWidth = 3;
@@ -129,8 +128,21 @@ checkBounds() {
     this.y = this.size;
   }
  }
-}
 
+collisionDetect() {
+  for (const ball of balls) {
+    if (ball.exists) {
+      const dx = this.x - ball.x;
+      const dy = this.y - ball.y;
+      const distance = Math.sqrt(dx * dx + dy * dy);
+
+      if (distance < this.size + ball.size) {
+        ball.exists = false;
+      }
+    }
+  }
+ }
+}
 
 const balls = [];
 
