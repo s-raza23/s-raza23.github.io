@@ -177,6 +177,7 @@ function loop() {
       ball.update();
       ball.collisionDetect();
   }
+}
 
   evilCircle.draw();
   evilCircle.checkBounds();
