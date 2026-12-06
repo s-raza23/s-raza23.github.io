@@ -138,6 +138,8 @@ collisionDetect() {
 
       if (distance < this.size + ball.size) {
         ball.exists = false;
+        ballCount--;
+        count.textContent = `Ball count: ${ballCount}`;
       }
     }
   }
