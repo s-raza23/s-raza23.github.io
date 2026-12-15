@@ -214,8 +214,15 @@ audio {
 }
 
 .show-hide {
+  cursor: pointer;
   text-align: center;
   width: 150px;
+  padding: 8px;
+  border: 1px solid #243b2f;
+  border-radius: 4px;
+  background-color: #243b2f;
+  color: #ffffff;
+  font: inherit;
 }
 
 .comment-form input, .comment-form label, .show-hide {
