@@ -121,9 +121,13 @@
 
         </aside>
         <section class="comments">
-          <button class="show-hide" type="button">Show comments</button>
+          <button class="show-hide" type="button"
+                  aria-expanded="false"
+                  aria-controls="comment-wrapper">
+            Show comments
+          </button>
 
-          <div class="comment-wrapper">
+          <div class="comment-wrapper" id="comment-wrapper">
 
             <h2>Add comment</h2>
 
