@@ -6,16 +6,13 @@ const commentWrapper = document.querySelector('.comment-wrapper');
 commentWrapper.style.display = 'none';
 
 showHideBtn.onclick = function() {
-  const isExpanded = showHideBtn.getAttribute('aria-expanded') === 'true';
-  
-  if(isExpanded) {
-    showHideBtn.textContent = 'Show comments';
-    showHideBtn.setAttribute('aria-expanded', 'false');
-    commentWrapper.style.display = 'none';
-  } else {
+  let showHideText = showHideBtn.textContent;
+  if(showHideText === 'Show comments') {
     showHideBtn.textContent = 'Hide comments';
-    showHideBtn.setAttribute('aria-expanded', 'true');
     commentWrapper.style.display = 'block';
+  } else {
+    showHideBtn.textContent = 'Show comments';
+    commentWrapper.style.display = 'none';
   }
 };
 

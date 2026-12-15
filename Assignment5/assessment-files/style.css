@@ -260,8 +260,3 @@ audio {
   flex: 5;
 }
 
-/* Make keyboard focus clearly visible */
-:focus-visible {
-  outline: 3px solid #ffbf47;
-  outline-offset: 3px;
-}
