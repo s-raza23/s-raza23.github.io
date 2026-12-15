@@ -7,7 +7,7 @@ html, body {
 
 html {
   font-size: 10px;
-  background-color: #dde;
+  background-color: #f4f4f4;
 }
 
 body {
@@ -51,8 +51,12 @@ p, li, table {
 
 /* || header layout */
 
-nav, article, footer, .secondary {
-  background-color: green;
+header, nav {
+  background-color: #243b2f;
+}
+
+article, footer, .secondary {
+  background-color: #ffffff;
 }
 
 article, footer, .secondary {
@@ -65,7 +69,7 @@ article {
 
 nav {
   height: 50px;
-  background-color: ff80ff;
+  background-color: #243b2f;
   display: flex;
   padding: 1% 0;
   margin-bottom: 10px;
@@ -89,7 +93,7 @@ nav a {
   font-size: 2rem;
   text-transform: uppercase;
   text-decoration: none;
-  color: black;
+  color: #ffffff;
 }
 
 nav .search {
